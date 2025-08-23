@@ -298,7 +298,7 @@ export default function Home() {
                     ))}
                   </div>
                   <p className="text-foreground mb-4 leading-relaxed">
-                    "{testimonial.quote}"
+                    &ldquo;{testimonial.quote};
                   </p>
                   <div>
                     <p className="font-semibold text-foreground">
@@ -323,8 +323,8 @@ export default function Home() {
               Transform Your Workspace Today
             </h2>
             <p className="text-lg text-accent-foreground/80 mb-8 max-w-2xl mx-auto">
-              Join thousands of teams who've made the switch to Workly. Get
-              started in seconds, no credit card required.
+              Join thousands of teams who&rsquo;ve made the switch to Workly.
+              Get started in seconds, no credit card required.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center max-w-md mx-auto mb-6">
